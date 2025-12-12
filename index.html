@@ -10,13 +10,18 @@
     <div class="container">
         <h1>井字遊戲</h1>
 
+        <div class="mode-selector">
+            <button class="mode-btn active" id="pvpBtn">雙人對戰</button>
+            <button class="mode-btn" id="aiBtn">電腦對戰</button>
+        </div>
+
         <div class="marquee-container">
             <div class="marquee-text" id="marqueeText">輪到 X 囉！</div>
         </div>
 
         <div class="stats-board">
             <div class="stat-item">
-                <div class="stat-label">玩家 X</div>
+                <div class="stat-label" id="xLabel">玩家 X</div>
                 <div class="stat-value" id="xWins">0</div>
             </div>
             <div class="stat-item">
@@ -24,7 +29,7 @@
                 <div class="stat-value" id="draws">0</div>
             </div>
             <div class="stat-item">
-                <div class="stat-label">玩家 O</div>
+                <div class="stat-label" id="oLabel">玩家 O</div>
                 <div class="stat-value" id="oWins">0</div>
             </div>
         </div>
@@ -39,10 +44,6 @@
             <div class="cell" data-index="6"></div>
             <div class="cell" data-index="7"></div>
             <div class="cell" data-index="8"></div>
-        </div>
-
-        <div class="game-result" id="gameResult">
-            <p id="status">輪到 X 囉！</p>
         </div>
 
         <button class="restart-btn" id="restartBtn">重新開始</button>
